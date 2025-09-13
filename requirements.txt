@@ -1,2 +1,1 @@
-pingo
-color
+golang.org/x/crypto/bcrypt

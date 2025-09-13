@@ -2,13 +2,15 @@
 
 ![Screen Capture](https://raw.githubusercontent.com/gagaltotal/Tot-Bcrypt/main/tot-bcrypt.png)
 
-#use python3, install package dependencies :
+#use go (golang), install package dependencies :
 
 ```sh
 $ git clone https://github.com/gagaltotal/Tot-Bcrypt
 $ cd Tot-Bcrypt
-$ sudo pip3 install -r requirements.txt
-$ ./tot-bcrypt & python3 tot-bcrypt.py
+$ go mod init Tot-Bcrypt
+$ go get golang.org/x/crypto/bcrypt
+$ go mod tidy
+$ go run tot.go
 
 #Example GNU/Linux :
 
@@ -25,5 +27,3 @@ $ ./tot-bcrypt & python3 tot-bcrypt.py
 
 decode bcrypt nya bro ? ketik (y) untuk melanjutkan decode, key (ctrl+c) tidak melanjutkan decode :  
 ```
-
-Recode Sumber : [https://github.com/BREAKTEAM/Debcrypt]
