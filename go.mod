@@ -1,5 +1,5 @@
 module Tot-bcrypt
 
-go 1.24.6
+go 1.25.0
 
-require golang.org/x/crypto v0.42.0
+require golang.org/x/crypto v0.52.0
